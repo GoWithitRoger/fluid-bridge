@@ -1,14 +1,10 @@
-<p align="center">
-  <img src="assets/fluid-bridge-mark.svg" width="176" alt="fluid-bridge mark">
-</p>
-
-# fluid-bridge
+# <img src="assets/fluid-bridge-mark.svg" alt="" width="36" align="absmiddle"> fluid-bridge
 
 A small, unofficial Python adapter for the
 [FluidAudio](https://github.com/FluidInference/FluidAudio) macOS command-line interface.
 
 The bridge lets Python code call FluidAudio without loading Swift or Rust into the same process.
-This is an unaffiliated hobby project, maintained when time allows.
+It is an independent project, not affiliated with FluidAudio.
 
 The adapter runs the separate FluidAudio CLI and returns its output and exit status. A small Python
 API and command-line wrapper cover common calls. See the [capability matrix](docs/CAPABILITIES.md)
